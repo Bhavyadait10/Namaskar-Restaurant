@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Namaskar - Chinese Fast Food | Bhandup, Mumbai</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="logo">🍜 NAMASKAR</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#order">Order Online</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">&#9776;</div>
+    <button class="dark-toggle" id="darkToggle" onclick="toggleDarkMode()" title="Toggle Dark/Light Mode">🌙</button>
+    <div class="cart-icon" onclick="toggleCart()">
+      🛒 <span class="cart-count" id="cartCount">0</span>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag">🥢 Authentic Chinese Fast Food</p>
+      <h1>Welcome to<br/><span>Namaskar</span></h1>
+      <p class="hero-sub">Delicious Chinese flavours, served fast & fresh in the heart of Bhandup, Mumbai.</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn-primary">View Menu</a>
+        <a href="#order" class="btn-secondary">Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU SECTION -->
+  <section class="section" id="menu">
+    <h2 class="section-title">Our Menu</h2>
+    <p class="section-sub">Freshly prepared, full of flavour</p>
+
+    <div class="menu-search">
+      <input type="text" id="menuSearch" placeholder="🔍 Search for a dish e.g. Schezwan, Hakka..." oninput="searchMenu(this.value)" />
+    </div>
+    <div class="menu-filter">
+      <button class="filter-btn active" onclick="filterMenu('all', this)">All</button>
+      <button class="filter-btn" onclick="filterMenu('rice', this)">🍚 Rice</button>
+      <button class="filter-btn" onclick="filterMenu('noodles', this)">🍜 Noodles</button>
+      <button class="filter-btn" onclick="filterMenu('soups', this)">🥣 Soups</button>
+      <button class="filter-btn" onclick="filterMenu('snacks', this)">🍗 Snacks</button>
+      <button class="filter-btn" onclick="filterMenu('chopsuey', this)">🥡 Chopsuey</button>
+      <button class="filter-btn" onclick="filterMenu('gravy', this)">🍲 Gravy & Dry</button>
+      <button class="filter-btn" onclick="filterMenu('paneer', this)">🧀 Mushroom & Paneer</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+
+      <!-- RICE -->
+
+      <!-- Egg Fried Rice -->
+      <div class="menu-card" data-name="Egg Fried Rice" data-price="200" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Egg Fried Rice</h3>
+  <p>Non-veg only</p>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹200 / Half ₹110</span>
+    <button class="add-btn"
+      onclick="addCustomItem('Egg Fried Rice','Non-Veg Full',200)">
+      Full
+    </button>
+    <button class="add-btn"
+      onclick="addCustomItem('Egg Fried Rice','Non-Veg Half',110)">
+      Half
+    </button>
+  </div>
+</div>
+
+<!-- Fried Rice -->
+      <div class="menu-card" data-name="Fried Rice" data-price="190" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Fried Rice</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹190 / Half ₹100</span>
+    <button class="add-btn"
+      onclick="addCustomItem('Fried Rice','Veg Full',190)">
+      Full
+    </button>
+    <button class="add-btn"
+      onclick="addCustomItem('Fried Rice','Veg Half',100)">
+      Half
+    </button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹220 / Half ₹110</span>
+    <button class="add-btn"
+      onclick="addCustomItem('Fried Rice','Non-Veg Full',220)">
+      Full
+    </button>
+    <button class="add-btn"
+      onclick="addCustomItem('Fried Rice','Non-Veg Half',110)">
+      Half
+    </button>
+  </div>
+</div>
+
+<!-- Jeera Rice -->
+      <div class="menu-card" data-name="Jeera Rice" data-price="190" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Jeera Rice</h3>
+  <p>Veg &amp; Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹190 / Half ₹100</span>
+    <button class="add-btn"
+      onclick="addCustomItem('Jeera Rice','Veg Full',190)">
+      Full
+    </button>
+    <button class="add-btn"
+      onclick="addCustomItem('Jeera Rice','Veg Half',100)">
+      Half
+    </button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹220 / Half ₹110</span>
+    <button class="add-btn"
+      onclick="addCustomItem('Jeera Rice','Non-Veg Full',220)">
+      Full
+    </button>
+    <button class="add-btn"
+      onclick="addCustomItem('Jeera Rice','Non-Veg Half',110)">
+      Half
+    </button>
+  </div>
+</div>
+
+<!-- Singapore Rice -->
+      <div class="menu-card" data-name="Singapore Rice" data-price="200" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Singapore Rice</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹200 / Half ₹110</span>
+    <button class="add-btn" onclick="addCustomItem('Singapore Rice','Veg Full',200)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Singapore Rice','Veg Half',110)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹220 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Singapore Rice','Non-Veg Full',220)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Singapore Rice','Non-Veg Half',120)">Half</button>
+  </div>
+</div>
+
+<!-- Hongkong Rice -->
+<div class="menu-card" data-name="Hongkong Rice" data-price="200" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Hongkong Rice</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹200 / Half ₹110</span>
+    <button class="add-btn" onclick="addCustomItem('Hongkong Rice','Veg Full',200)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Hongkong Rice','Veg Half',110)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹220 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Hongkong Rice','Non-Veg Full',220)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Hongkong Rice','Non-Veg Half',120)">Half</button>
+  </div>
+</div>
+
+<!-- Schezwan Rice -->
+<div class="menu-card" data-name="Schezwan Rice" data-price="210" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Schezwan Rice</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹210 / Half ₹110</span>
+    <button class="add-btn" onclick="addCustomItem('Schezwan Rice','Veg Full',210)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Schezwan Rice','Veg Half',110)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹220 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Schezwan Rice','Non-Veg Full',220)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Schezwan Rice','Non-Veg Half',120)">Half</button>
+  </div>
+</div>
+
+<!-- Triple Schezwan Rice -->
+<div class="menu-card" data-name="Triple Schezwan Rice" data-price="210" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Triple Schezwan Rice</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹210 / Half ₹110</span>
+    <button class="add-btn" onclick="addCustomItem('Triple Schezwan Rice','Veg Full',210)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Triple Schezwan Rice','Veg Half',110)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹230 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Triple Schezwan Rice','Non-Veg Full',230)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Triple Schezwan Rice','Non-Veg Half',120)">Half</button>
+  </div>
+</div>
+
+<!-- Manchurian Rice -->
+<div class="menu-card" data-name="Manchurian Rice" data-price="210" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Manchurian Rice</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹210 / Half ₹110</span>
+    <button class="add-btn" onclick="addCustomItem('Manchurian Rice','Veg Full',210)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Manchurian Rice','Veg Half',110)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹220 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Manchurian Rice','Non-Veg Full',220)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Manchurian Rice','Non-Veg Half',120)">Half</button>
+  </div>
+</div>
+
+<!-- Dream of Heaven Rice -->
+<div class="menu-card" data-name="Dream of Heaven Rice" data-price="270" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Dream of Heaven Rice</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹270 / Half ₹140</span>
+    <button class="add-btn" onclick="addCustomItem('Dream of Heaven Rice','Veg Full',270)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Dream of Heaven Rice','Veg Half',140)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹300 / Half ₹150</span>
+    <button class="add-btn" onclick="addCustomItem('Dream of Heaven Rice','Non-Veg Full',300)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Dream of Heaven Rice','Non-Veg Half',150)">Half</button>
+  </div>
+</div>
+
+<!-- Japanese Rice -->
+<div class="menu-card" data-name="Japanese Rice" data-price="220" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Japanese Rice</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹220 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Japanese Rice','Veg Full',220)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Japanese Rice','Veg Half',120)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹240 / Half ₹130</span>
+    <button class="add-btn" onclick="addCustomItem('Japanese Rice','Non-Veg Full',240)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Japanese Rice','Non-Veg Half',130)">Half</button>
+  </div>
+</div>
+
+<!-- Mushroom Rice -->
+<div class="menu-card" data-name="Mushroom Rice" data-price="210" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Mushroom Rice</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹210 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Mushroom Rice','Veg Full',210)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Mushroom Rice','Veg Half',120)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹230 / Half ₹130</span>
+    <button class="add-btn" onclick="addCustomItem('Mushroom Rice','Non-Veg Full',230)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Mushroom Rice','Non-Veg Half',130)">Half</button>
+  </div>
+</div>
+
+<!-- Mushroom Manchurian Rice -->
+<div class="menu-card" data-name="Mushroom Manchurian Rice" data-price="230" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Mushroom Manchurian Rice</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹230 / Half ₹130</span>
+    <button class="add-btn" onclick="addCustomItem('Mushroom Manchurian Rice','Veg Full',230)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Mushroom Manchurian Rice','Veg Half',130)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹250 / Half ₹140</span>
+    <button class="add-btn" onclick="addCustomItem('Mushroom Manchurian Rice','Non-Veg Full',250)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Mushroom Manchurian Rice','Non-Veg Half',140)">Half</button>
+  </div>
+</div>
+
+<!-- Paneer Fried Rice -->
+<div class="menu-card" data-name="Paneer Fried Rice" data-price="210" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Paneer Fried Rice</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹210 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Paneer Fried Rice','Veg Full',210)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Paneer Fried Rice','Veg Half',120)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹240 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Paneer Fried Rice','Non-Veg Full',240)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Paneer Fried Rice','Non-Veg Half',120)">Half</button>
+  </div>
+</div>
+
+<!-- 1000 Rice -->
+<div class="menu-card" data-name="1000 Rice" data-price="270" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>1000 Rice</h3>
+  <p>Veg & Non-veg available</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹270 / Half ₹140</span>
+    <button class="add-btn" onclick="addCustomItem('1000 Rice','Veg Full',270)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('1000 Rice','Veg Half',140)">Half</button>
+  </div>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹300 / Half ₹150</span>
+    <button class="add-btn" onclick="addCustomItem('1000 Rice','Non-Veg Full',300)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('1000 Rice','Non-Veg Half',150)">Half</button>
+  </div>
+</div>
+
+<!-- Sherfa Rice -->
+<div class="menu-card" data-name="Sherfa Rice" data-price="270" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Sherfa Rice</h3>
+  <p>Veg & Non-veg available</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹270 / Half ₹140</span>
+    <button class="add-btn" onclick="addCustomItem('Sherfa Rice','Veg Full',270)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Sherfa Rice','Veg Half',140)">Half</button>
+  </div>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹300 / Half ₹150</span>
+    <button class="add-btn" onclick="addCustomItem('Sherfa Rice','Non-Veg Full',300)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Sherfa Rice','Non-Veg Half',150)">Half</button>
+  </div>
+</div>
+
+<!-- Mixed Fried Rice -->
+<div class="menu-card" data-name="Mixed Fried Rice" data-price="210" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Mixed Fried Rice</h3>
+  <p>Veg & Non-veg available</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹210 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Mixed Fried Rice','Veg Full',210)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Mixed Fried Rice','Veg Half',120)">Half</button>
+  </div>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹240 / Half ₹130</span>
+    <button class="add-btn" onclick="addCustomItem('Mixed Fried Rice','Non-Veg Full',240)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Mixed Fried Rice','Non-Veg Half',130)">Half</button>
+  </div>
+</div>
+
+<!-- Paneer Schezwan Rice -->
+<div class="menu-card" data-name="Paneer Schezwan Rice" data-price="230" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Paneer Schezwan Rice</h3>
+  <p>Veg & Non-veg available</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹230 / Half ₹130</span>
+    <button class="add-btn" onclick="addCustomItem('Paneer Schezwan Rice','Veg Full',230)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Paneer Schezwan Rice','Veg Half',130)">Half</button>
+  </div>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹260 / Half ₹140</span>
+    <button class="add-btn" onclick="addCustomItem('Paneer Schezwan Rice','Non-Veg Full',260)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Paneer Schezwan Rice','Non-Veg Half',140)">Half</button>
+  </div>
+</div>
+
+<!-- Combination Rice -->
+<div class="menu-card" data-name="Combination Rice" data-price="210" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Combination Rice</h3>
+  <p>Veg & Non-veg available</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹210 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Combination Rice','Veg Full',210)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Combination Rice','Veg Half',120)">Half</button>
+  </div>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹230 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Combination Rice','Non-Veg Full',230)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Combination Rice','Non-Veg Half',120)">Half</button>
+  </div>
+</div>
+
+<!-- Combination Schezwan Rice -->
+<div class="menu-card" data-name="Combination Schezwan Rice" data-price="220" data-category="rice">
+  <div class="menu-emoji">🍚</div>
+  <h3>Combination Schezwan Rice</h3>
+  <p>Veg & Non-veg available</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹220 / Half ₹130</span>
+    <button class="add-btn" onclick="addCustomItem('Combination Schezwan Rice','Veg Full',220)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Combination Schezwan Rice','Veg Half',130)">Half</button>
+  </div>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹240 / Half ₹130</span>
+    <button class="add-btn" onclick="addCustomItem('Combination Schezwan Rice','Non-Veg Full',240)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Combination Schezwan Rice','Non-Veg Half',130)">Half</button>
+  </div>
+</div>
+
+      <!-- NOODLES -->
+
+      <!-- Egg Fried Noodles -->
+<div class="menu-card" data-name="Egg Fried Noodles" data-price="220" data-category="noodles">
+  <div class="menu-emoji">🍜</div>
+  <h3>Egg Fried Noodles</h3>
+  <p>Non-veg only</p>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹220 / Half ₹110</span>
+    <button class="add-btn" onclick="addCustomItem('Egg Fried Noodles','Non-Veg Full',220)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Egg Fried Noodles','Non-Veg Half',110)">Half</button>
+  </div>
+</div>
+
+<!-- Hakka Noodles -->
+<div class="menu-card" data-name="Hakka Noodles" data-price="190" data-category="noodles">
+  <div class="menu-emoji">🍜</div>
+  <h3>Hakka Noodles</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹190 / Half ₹100</span>
+    <button class="add-btn" onclick="addCustomItem('Hakka Noodles','Veg Full',190)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Hakka Noodles','Veg Half',100)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹220 / Half ₹110</span>
+    <button class="add-btn" onclick="addCustomItem('Hakka Noodles','Non-Veg Full',220)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Hakka Noodles','Non-Veg Half',110)">Half</button>
+  </div>
+</div>
+
+<!-- Jeera Noodles -->
+<div class="menu-card" data-name="Jeera Noodles" data-price="190" data-category="noodles">
+  <div class="menu-emoji">🍜</div>
+  <h3>Jeera Noodles</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹190 / Half ₹100</span>
+    <button class="add-btn" onclick="addCustomItem('Jeera Noodles','Veg Full',190)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Jeera Noodles','Veg Half',100)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹220 / Half ₹110</span>
+    <button class="add-btn" onclick="addCustomItem('Jeera Noodles','Non-Veg Full',220)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Jeera Noodles','Non-Veg Half',110)">Half</button>
+  </div>
+</div>
+
+<!-- Hongkong Noodles -->
+<div class="menu-card" data-name="Hongkong Noodles" data-price="200" data-category="noodles">
+  <div class="menu-emoji">🍜</div>
+  <h3>Hongkong Noodles</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹200 / Half ₹110</span>
+    <button class="add-btn" onclick="addCustomItem('Hongkong Noodles','Veg Full',200)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Hongkong Noodles','Veg Half',110)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹230 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Hongkong Noodles','Non-Veg Full',230)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Hongkong Noodles','Non-Veg Half',120)">Half</button>
+  </div>
+</div>
+
+<!-- Singapore Noodles -->
+<div class="menu-card" data-name="Singapore Noodles" data-price="200" data-category="noodles">
+  <div class="menu-emoji">🍜</div>
+  <h3>Singapore Noodles</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹200 / Half ₹110</span>
+    <button class="add-btn" onclick="addCustomItem('Singapore Noodles','Veg Full',200)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Singapore Noodles','Veg Half',110)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹230 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Singapore Noodles','Non-Veg Full',230)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Singapore Noodles','Non-Veg Half',120)">Half</button>
+  </div>
+</div>
+
+      <!-- Schezwan Noodles -->
+<div class="menu-card" data-name="Schezwan Noodles" data-price="210" data-category="noodles">
+  <div class="menu-emoji">🍜</div>
+  <h3>Schezwan Noodles</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹210 / Half ₹110</span>
+    <button class="add-btn" onclick="addCustomItem('Schezwan Noodles','Veg Full',210)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Schezwan Noodles','Veg Half',110)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹230 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Schezwan Noodles','Non-Veg Full',230)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Schezwan Noodles','Non-Veg Half',120)">Half</button>
+  </div>
+</div>
+
+<!-- Triple Schezwan Noodles -->
+<div class="menu-card" data-name="Triple Schezwan Noodles" data-price="210" data-category="noodles">
+  <div class="menu-emoji">🍜</div>
+  <h3>Triple Schezwan Noodles</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹210 / Half ₹110</span>
+    <button class="add-btn" onclick="addCustomItem('Triple Schezwan Noodles','Veg Full',210)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Triple Schezwan Noodles','Veg Half',110)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹240 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Triple Schezwan Noodles','Non-Veg Full',240)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Triple Schezwan Noodles','Non-Veg Half',120)">Half</button>
+  </div>
+</div>
+
+<!-- Manchurian Noodles -->
+<div class="menu-card" data-name="Manchurian Noodles" data-price="210" data-category="noodles">
+  <div class="menu-emoji">🍜</div>
+  <h3>Manchurian Noodles</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹210 / Half ₹110</span>
+    <button class="add-btn" onclick="addCustomItem('Manchurian Noodles','Veg Full',210)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Manchurian Noodles','Veg Half',110)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹230 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Manchurian Noodles','Non-Veg Full',230)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Manchurian Noodles','Non-Veg Half',120)">Half</button>
+  </div>
+</div>
+
+<!-- Dream of Heaven Noodles -->
+<div class="menu-card" data-name="Dream of Heaven Noodles" data-price="270" data-category="noodles">
+  <div class="menu-emoji">🍜</div>
+  <h3>Dream of Heaven Noodles</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹270 / Half ₹140</span>
+    <button class="add-btn" onclick="addCustomItem('Dream of Heaven Noodles','Veg Full',270)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Dream of Heaven Noodles','Veg Half',140)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹300 / Half ₹150</span>
+    <button class="add-btn" onclick="addCustomItem('Dream of Heaven Noodles','Non-Veg Full',300)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Dream of Heaven Noodles','Non-Veg Half',150)">Half</button>
+  </div>
+</div>
+
+<!-- Japanese Noodles -->
+<div class="menu-card" data-name="Japanese Noodles" data-price="220" data-category="noodles">
+  <div class="menu-emoji">🍜</div>
+  <h3>Japanese Noodles</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹220 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Japanese Noodles','Veg Full',220)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Japanese Noodles','Veg Half',120)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹240 / Half ₹130</span>
+    <button class="add-btn" onclick="addCustomItem('Japanese Noodles','Non-Veg Full',240)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Japanese Noodles','Non-Veg Half',130)">Half</button>
+  </div>
+</div>
+
+<!-- Mushroom Noodles -->
+<div class="menu-card" data-name="Mushroom Noodles" data-price="210" data-category="noodles">
+  <div class="menu-emoji">🍜</div>
+  <h3>Mushroom Noodles</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹210 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Mushroom Noodles','Veg Full',210)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Mushroom Noodles','Veg Half',120)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹230 / Half ₹130</span>
+    <button class="add-btn" onclick="addCustomItem('Mushroom Noodles','Non-Veg Full',230)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Mushroom Noodles','Non-Veg Half',130)">Half</button>
+  </div>
+</div>
+
+      <!-- Mushroom Manchurian Noodles -->
+<div class="menu-card" data-name="Mushroom Manchurian Noodles" data-price="230" data-category="noodles">
+  <div class="menu-emoji">🍜</div>
+  <h3>Mushroom Manchurian Noodles</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹230 / Half ₹130</span>
+    <button class="add-btn" onclick="addCustomItem('Mushroom Manchurian Noodles','Veg Full',230)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Mushroom Manchurian Noodles','Veg Half',130)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹250 / Half ₹140</span>
+    <button class="add-btn" onclick="addCustomItem('Mushroom Manchurian Noodles','Non-Veg Full',250)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Mushroom Manchurian Noodles','Non-Veg Half',140)">Half</button>
+  </div>
+</div>
+
+<!-- Paneer Fried Noodles -->
+<div class="menu-card" data-name="Paneer Fried Noodles" data-price="210" data-category="noodles">
+  <div class="menu-emoji">🍜</div>
+  <h3>Paneer Fried Noodles</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹210 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Paneer Fried Noodles','Veg Full',210)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Paneer Fried Noodles','Veg Half',120)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹240 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Paneer Fried Noodles','Non-Veg Full',240)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Paneer Fried Noodles','Non-Veg Half',120)">Half</button>
+  </div>
+</div>
+
+<!-- 1000 Noodles -->
+<div class="menu-card" data-name="1000 Noodles" data-price="270" data-category="noodles">
+  <div class="menu-emoji">🍜</div>
+  <h3>1000 Noodles</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹270 / Half ₹140</span>
+    <button class="add-btn" onclick="addCustomItem('1000 Noodles','Veg Full',270)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('1000 Noodles','Veg Half',140)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹300 / Half ₹150</span>
+    <button class="add-btn" onclick="addCustomItem('1000 Noodles','Non-Veg Full',300)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('1000 Noodles','Non-Veg Half',150)">Half</button>
+  </div>
+</div>
+
+<!-- Sherfa Noodles -->
+<div class="menu-card" data-name="Sherfa Noodles" data-price="270" data-category="noodles">
+  <div class="menu-emoji">🍜</div>
+  <h3>Sherfa Noodles</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹270 / Half ₹140</span>
+    <button class="add-btn" onclick="addCustomItem('Sherfa Noodles','Veg Full',270)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Sherfa Noodles','Veg Half',140)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹300 / Half ₹150</span>
+    <button class="add-btn" onclick="addCustomItem('Sherfa Noodles','Non-Veg Full',300)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Sherfa Noodles','Non-Veg Half',150)">Half</button>
+  </div>
+</div>
+
+<!-- Mixed Fried Noodles -->
+<div class="menu-card" data-name="Mixed Fried Noodles" data-price="210" data-category="noodles">
+  <div class="menu-emoji">🍜</div>
+  <h3>Mixed Fried Noodles</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹210 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Mixed Fried Noodles','Veg Full',210)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Mixed Fried Noodles','Veg Half',120)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹240 / Half ₹130</span>
+    <button class="add-btn" onclick="addCustomItem('Mixed Fried Noodles','Non-Veg Full',240)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Mixed Fried Noodles','Non-Veg Half',130)">Half</button>
+  </div>
+</div>
+
+<!-- Paneer Schezwan Noodles -->
+<div class="menu-card" data-name="Paneer Schezwan Noodles" data-price="230" data-category="noodles">
+  <div class="menu-emoji">🍜</div>
+  <h3>Paneer Schezwan Noodles</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹230 / Half ₹130</span>
+    <button class="add-btn" onclick="addCustomItem('Paneer Schezwan Noodles','Veg Full',230)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Paneer Schezwan Noodles','Veg Half',130)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹260 / Half ₹140</span>
+    <button class="add-btn" onclick="addCustomItem('Paneer Schezwan Noodles','Non-Veg Full',260)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Paneer Schezwan Noodles','Non-Veg Half',140)">Half</button>
+  </div>
+</div>
+
+      <!-- SOUPS -->
+      <!-- Namaskar Special Soup -->
+<div class="menu-card" data-name="Namaskar Special Soup" data-price="220" data-category="soups">
+  <div class="menu-emoji">🥣</div>
+  <h3>Namaskar Special Soup</h3>
+  <p>Veg & Non-veg available</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹220 / Half ₹110</span>
+    <button class="add-btn" onclick="addCustomItem('Namaskar Special Soup','Veg Full',220)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Namaskar Special Soup','Veg Half',110)">Half</button>
+  </div>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹220 / Half ₹110</span>
+    <button class="add-btn" onclick="addCustomItem('Namaskar Special Soup','Non-Veg Full',220)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Namaskar Special Soup','Non-Veg Half',110)">Half</button>
+  </div>
+</div>
+
+<!-- Manchow Soup -->
+<div class="menu-card" data-name="Manchow Soup" data-price="150" data-category="soups">
+  <div class="menu-emoji">🥣</div>
+  <h3>Manchow Soup</h3>
+  <p>Veg & Non-veg available</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹150 / Half ₹80</span>
+    <button class="add-btn" onclick="addCustomItem('Manchow Soup','Veg Full',150)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Manchow Soup','Veg Half',80)">Half</button>
+  </div>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹180 / Half ₹90</span>
+    <button class="add-btn" onclick="addCustomItem('Manchow Soup','Non-Veg Full',180)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Manchow Soup','Non-Veg Half',90)">Half</button>
+  </div>
+</div>
+
+<!-- Hot & Sour Soup -->
+<div class="menu-card" data-name="Hot & Sour Soup" data-price="170" data-category="soups">
+  <div class="menu-emoji">🥣</div>
+  <h3>Hot & Sour Soup</h3>
+  <p>Veg & Non-veg available</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹170 / Half ₹90</span>
+    <button class="add-btn" onclick="addCustomItem('Hot & Sour Soup','Veg Full',170)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Hot & Sour Soup','Veg Half',90)">Half</button>
+  </div>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹180 / Half ₹90</span>
+    <button class="add-btn" onclick="addCustomItem('Hot & Sour Soup','Non-Veg Full',180)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Hot & Sour Soup','Non-Veg Half',90)">Half</button>
+  </div>
+</div>
+
+<!-- Noodles Soup -->
+<div class="menu-card" data-name="Noodles Soup" data-price="170" data-category="soups">
+  <div class="menu-emoji">🥣</div>
+  <h3>Noodles Soup</h3>
+  <p>Veg & Non-veg available</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹170 / Half ₹90</span>
+    <button class="add-btn" onclick="addCustomItem('Noodles Soup','Veg Full',170)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Noodles Soup','Veg Half',90)">Half</button>
+  </div>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹200 / Half ₹100</span>
+    <button class="add-btn" onclick="addCustomItem('Noodles Soup','Non-Veg Full',200)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Noodles Soup','Non-Veg Half',100)">Half</button>
+  </div>
+</div>
+
+<!-- Tomato Soup -->
+<div class="menu-card" data-name="Tomato Soup" data-price="190" data-category="soups">
+  <div class="menu-emoji">🍅</div>
+  <h3>Tomato Soup</h3>
+  <p>Veg only</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹190</span>
+    <button class="add-btn" onclick="addCustomItem('Tomato Soup','Full',190)">Add</button>
+  </div>
+</div>
+
+<!-- Hongkong Soup -->
+<div class="menu-card" data-name="Hongkong Soup" data-price="170" data-category="soups">
+  <div class="menu-emoji">🥣</div>
+  <h3>Hongkong Soup</h3>
+  <p>Veg & Non-veg available</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹170 / Half ₹90</span>
+    <button class="add-btn" onclick="addCustomItem('Hongkong Soup','Veg Full',170)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Hongkong Soup','Veg Half',90)">Half</button>
+  </div>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹190 / Half ₹100</span>
+    <button class="add-btn" onclick="addCustomItem('Hongkong Soup','Non-Veg Full',190)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Hongkong Soup','Non-Veg Half',100)">Half</button>
+  </div>
+</div>
+
+<!-- Clear Soup -->
+<div class="menu-card" data-name="Clear Soup" data-price="170" data-category="soups">
+  <div class="menu-emoji">🥣</div>
+  <h3>Clear Soup</h3>
+  <p>Veg & Non-veg available</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹170</span>
+    <button class="add-btn" onclick="addCustomItem('Clear Soup','Veg Full',170)">Add</button>
+  </div>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹190</span>
+    <button class="add-btn" onclick="addCustomItem('Clear Soup','Non-Veg Full',190)">Add</button>
+  </div>
+</div>
+
+<!-- Dragon Soup -->
+<div class="menu-card" data-name="Dragon Soup" data-price="170" data-category="soups">
+  <div class="menu-emoji">🥣</div>
+  <h3>Dragon Soup</h3>
+  <p>Veg & Non-veg available</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹170 / Half ₹100</span>
+    <button class="add-btn" onclick="addCustomItem('Dragon Soup','Veg Full',170)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Dragon Soup','Veg Half',100)">Half</button>
+  </div>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹200</span>
+    <button class="add-btn" onclick="addCustomItem('Dragon Soup','Non-Veg Full',200)">Add</button>
+  </div>
+</div>
+
+<!-- Chicken Lung Fung Soup -->
+<div class="menu-card" data-name="Chicken Lung Fung Soup" data-price="200" data-category="soups">
+  <div class="menu-emoji">🍗</div>
+  <h3>Chicken Lung Fung Soup</h3>
+  <p>Non-veg only</p>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹200</span>
+    <button class="add-btn" onclick="addCustomItem('Chicken Lung Fung Soup','Full',200)">Add</button>
+  </div>
+</div>
+
+      <!-- SNACKS -->
+
+      <!-- Lollipop Deep Fry -->
+<div class="menu-card" data-name="Lollipop Deep Fry" data-price="200" data-category="snacks">
+  <div class="menu-emoji">🍗</div>
+  <h3>Lollipop Deep Fry</h3>
+  <p>Non-veg only</p>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">6 pcs ₹200 / 4 pcs ₹140</span>
+    <button class="add-btn" onclick="addCustomItem('Lollipop Deep Fry','6 pcs',200)">6 pcs</button>
+    <button class="add-btn" onclick="addCustomItem('Lollipop Deep Fry','4 pcs',140)">4 pcs</button>
+  </div>
+</div>
+
+<!-- Lollipop Masala Dry -->
+<div class="menu-card" data-name="Lollipop Masala Dry" data-price="240" data-category="snacks">
+  <div class="menu-emoji">🍗</div>
+  <h3>Lollipop Masala Dry</h3>
+  <p>Non-veg only</p>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">6 pcs ₹240 / 4 pcs ₹170</span>
+    <button class="add-btn" onclick="addCustomItem('Lollipop Masala Dry','6 pcs',240)">6 pcs</button>
+    <button class="add-btn" onclick="addCustomItem('Lollipop Masala Dry','4 pcs',170)">4 pcs</button>
+  </div>
+</div>
+
+<!-- Lollipop Gravy -->
+<div class="menu-card" data-name="Lollipop Gravy" data-price="240" data-category="snacks">
+  <div class="menu-emoji">🍗</div>
+  <h3>Lollipop Gravy</h3>
+  <p>Non-veg only</p>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">6 pcs ₹240 / 4 pcs ₹170</span>
+    <button class="add-btn" onclick="addCustomItem('Lollipop Gravy','6 pcs',240)">6 pcs</button>
+    <button class="add-btn" onclick="addCustomItem('Lollipop Gravy','4 pcs',170)">4 pcs</button>
+  </div>
+</div>
+
+      <!-- CHOPSUEY -->
+
+      <!-- American Chopsuey -->
+<div class="menu-card" data-name="American Chopsuey" data-price="200" data-category="chopsuey">
+  <div class="menu-emoji">🥡</div>
+  <h3>American Chopsuey</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹200 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('American Chopsuey','Veg Full',200)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('American Chopsuey','Veg Half',120)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹220 / Half ₹130</span>
+    <button class="add-btn" onclick="addCustomItem('American Chopsuey','Non-Veg Full',220)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('American Chopsuey','Non-Veg Half',130)">Half</button>
+  </div>
+</div>
+
+<!-- Chinese Chopsuey -->
+<div class="menu-card" data-name="Chinese Chopsuey" data-price="210" data-category="chopsuey">
+  <div class="menu-emoji">🥡</div>
+  <h3>Chinese Chopsuey</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹210 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Chinese Chopsuey','Veg Full',210)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Chinese Chopsuey','Veg Half',120)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹240 / Half ₹130</span>
+    <button class="add-btn" onclick="addCustomItem('Chinese Chopsuey','Non-Veg Full',240)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Chinese Chopsuey','Non-Veg Half',130)">Half</button>
+  </div>
+</div>
+
+<!-- Chinese Bhel -->
+<div class="menu-card" data-name="Chinese Bhel" data-price="210" data-category="chopsuey">
+  <div class="menu-emoji">🥡</div>
+  <h3>Chinese Bhel</h3>
+  <p>Veg & Non-veg available</p>
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹210 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Chinese Bhel','Veg Full',210)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Chinese Bhel','Veg Half',120)">Half</button>
+  </div>
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹230 / Half ₹130</span>
+    <button class="add-btn" onclick="addCustomItem('Chinese Bhel','Non-Veg Full',230)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Chinese Bhel','Non-Veg Half',130)">Half</button>
+  </div>
+</div>
+
+      <!-- GRAVY & DRY -->
+      <!-- Chilli -->
+<div class="menu-card" data-name="Chilli" data-price="190" data-category="gravy">
+  <div class="menu-emoji">🍲</div>
+  <h3>Chilli</h3>
+  <p>Veg & Non-veg available</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹190 / Half ₹130</span>
+    <button class="add-btn" onclick="addCustomItem('Chilli','Veg Full',190)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Chilli','Veg Half',130)">Half</button>
+  </div>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹240 / Half ₹170</span>
+    <button class="add-btn" onclick="addCustomItem('Chilli','Non-Veg Full',240)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Chilli','Non-Veg Half',170)">Half</button>
+  </div>
+</div>
+
+<!-- Manchurian -->
+<div class="menu-card" data-name="Manchurian" data-price="180" data-category="gravy">
+  <div class="menu-emoji">🍲</div>
+  <h3>Manchurian</h3>
+  <p>Veg & Non-veg available</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹180 / Half ₹120</span>
+    <button class="add-btn" onclick="addCustomItem('Manchurian','Veg Full',180)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Manchurian','Veg Half',120)">Half</button>
+  </div>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹220 / Half ₹170</span>
+    <button class="add-btn" onclick="addCustomItem('Manchurian','Non-Veg Full',220)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Manchurian','Non-Veg Half',170)">Half</button>
+  </div>
+</div>
+
+<!-- Crispy -->
+<div class="menu-card" data-name="Crispy" data-price="210" data-category="gravy">
+  <div class="menu-emoji">🍲</div>
+  <h3>Crispy</h3>
+  <p>Veg & Non-veg available</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹210 / Half ₹130</span>
+    <button class="add-btn" onclick="addCustomItem('Crispy','Veg Full',210)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Crispy','Veg Half',130)">Half</button>
+  </div>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹240 / Half ₹170</span>
+    <button class="add-btn" onclick="addCustomItem('Crispy','Non-Veg Full',240)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Crispy','Non-Veg Half',170)">Half</button>
+  </div>
+</div>
+
+<!-- Chicken 65 -->
+<div class="menu-card" data-name="Chicken 65" data-price="220" data-category="gravy">
+  <div class="menu-emoji">🍗</div>
+  <h3>Chicken 65</h3>
+  <p>Non-veg only</p>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹220 / Half ₹170</span>
+    <button class="add-btn" onclick="addCustomItem('Chicken 65','Full',220)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Chicken 65','Half',170)">Half</button>
+  </div>
+</div>
+
+<!-- Chicken Schezwan -->
+<div class="menu-card" data-name="Chicken Schezwan" data-price="220" data-category="gravy">
+  <div class="menu-emoji">🍗</div>
+  <h3>Chicken Schezwan</h3>
+  <p>Non-veg only</p>
+
+  <div class="price-row">
+    <span class="veg-tag non">Non-veg</span>
+    <span class="price">Full ₹220 / Half ₹170</span>
+    <button class="add-btn" onclick="addCustomItem('Chicken Schezwan','Full',220)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Chicken Schezwan','Half',170)">Half</button>
+  </div>
+</div>
+
+      <!-- MUSHROOM & PANEER -->
+      <!-- Paneer / Mushroom Crispy -->
+<div class="menu-card" data-name="Paneer / Mushroom Crispy" data-price="240" data-category="paneer">
+  <div class="menu-emoji">🧀</div>
+  <h3>Paneer / Mushroom Crispy</h3>
+  <p>Veg only</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹240 / Half ₹170</span>
+    <button class="add-btn" onclick="addCustomItem('Paneer / Mushroom Crispy','Full',240)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Paneer / Mushroom Crispy','Half',170)">Half</button>
+  </div>
+</div>
+
+<!-- Paneer / Mushroom Manchurian -->
+<div class="menu-card" data-name="Paneer / Mushroom Manchurian" data-price="220" data-category="paneer">
+  <div class="menu-emoji">🧀</div>
+  <h3>Paneer / Mushroom Manchurian</h3>
+  <p>Veg only</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹220 / Half ₹170</span>
+    <button class="add-btn" onclick="addCustomItem('Paneer / Mushroom Manchurian','Full',220)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Paneer / Mushroom Manchurian','Half',170)">Half</button>
+  </div>
+</div>
+
+<!-- Paneer / Mushroom Schezwan -->
+<div class="menu-card" data-name="Paneer / Mushroom Schezwan" data-price="240" data-category="paneer">
+  <div class="menu-emoji">🧀</div>
+  <h3>Paneer / Mushroom Schezwan</h3>
+  <p>Veg only</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹240 / Half ₹170</span>
+    <button class="add-btn" onclick="addCustomItem('Paneer / Mushroom Schezwan','Full',240)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Paneer / Mushroom Schezwan','Half',170)">Half</button>
+  </div>
+</div>
+
+<!-- Paneer / Mushroom Chilli -->
+<div class="menu-card" data-name="Paneer / Mushroom Chilli" data-price="240" data-category="paneer">
+  <div class="menu-emoji">🧀</div>
+  <h3>Paneer / Mushroom Chilli</h3>
+  <p>Veg only</p>
+
+  <div class="price-row">
+    <span class="veg-tag veg">Veg</span>
+    <span class="price">Full ₹240 / Half ₹170</span>
+    <button class="add-btn" onclick="addCustomItem('Paneer / Mushroom Chilli','Full',240)">Full</button>
+    <button class="add-btn" onclick="addCustomItem('Paneer / Mushroom Chilli','Half',170)">Half</button>
+  </div>
+</div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="section about-section" id="about">
+    <div class="about-content">
+      <h2 class="section-title" style="text-align:left">About Us</h2>
+      <p>Namaskar is a family-run Chinese fast food restaurant located in Bhandup West, Mumbai. We have been serving the local community with love, using fresh ingredients and authentic recipes.</p>
+      <p>Every dish is cooked fresh to order — no compromises on taste or quality. Whether you're dining in or ordering online, we make sure every bite feels like home.</p>
+      <div class="about-stats">
+        <div class="stat"><span>500+</span><p>Happy Customers</p></div>
+        <div class="stat"><span>50+</span><p>Menu Items</p></div>
+        <div class="stat"><span>100%</span><p>Fresh Ingredients</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY SECTION -->
+<section class="section gallery-section" id="gallery">
+  <h2 class="section-title">Our Restaurant</h2>
+  <p class="section-sub">Come visit us at Bhandup West, Mumbai 📍</p>
+  <div class="gallery-grid">
+    <div class="gallery-item gallery-large">
+      <img src="namaskar2.webp" alt="Namaskar Restaurant Front" />
+      <div class="gallery-caption">🏮 Our Restaurant — Bhandup West</div>
+    </div>
+    <div class="gallery-col">
+      <div class="gallery-item">
+        <img src="namaskar1.webp" alt="Namaskar Dining Area" />
+        <div class="gallery-caption">🪑 Dine-In Area</div>
+      </div>
+      <div class="gallery-item">
+        <img src="menu1.png" alt="Namaskar Menu Page 1" />
+        <div class="gallery-caption">📋 Our Menu — Rice &amp; Noodles</div>
+      </div>
+      <div class="gallery-item">
+        <img src="menu2.png" alt="Namaskar Menu Page 2" />
+        <div class="gallery-caption">📋 Our Menu — Soups &amp; Snacks</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- ORDER ONLINE SECTION -->
+  <section class="section order-section" id="order">
+    <h2 class="section-title">Order Online</h2>
+    <p class="section-sub">Get your favourite Chinese food delivered to your doorstep!</p>
+    <div class="order-cards">
+      <a href="https://www.swiggy.com" target="_blank" class="order-card swiggy">
+        <div class="order-logo">🛵</div>
+        <h3>Order on Swiggy</h3>
+        <p>Fast delivery via Swiggy</p>
+      </a>
+      <a href="https://www.zomato.com" target="_blank" class="order-card zomato">
+        <div class="order-logo">🍽️</div>
+        <h3>Order on Zomato</h3>
+        <p>Track your order live</p>
+      </a>
+    </div>
+    <p class="order-note">* Search <strong>"Namaskar Bhandup"</strong> on Swiggy or Zomato to find us!</p>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section contact-section" id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <p class="section-sub">We'd love to hear from you</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <span>📍</span>
+          <p>Shop No 16, Ramkrishna Apartment,<br/>Bhandup (West), Mumbai – 400078</p>
+        </div>
+        <div class="contact-item">
+          <span>📞</span>
+          <p><a href="tel:9987560443">9987560443</a> &amp; <a href="tel:9004301522">9004301522</a></p>
+        </div>
+        <div class="contact-item">
+          <span>🕐</span>
+          <p>Open Daily: 12:00 PM – 11:00 PM</p>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="tel" placeholder="Your Phone Number" required />
+        <textarea placeholder="Your Message or Feedback" rows="4" required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+        <p class="form-success" id="formSuccess">✅ Message sent! We'll get back to you soon.</p>
+      </form>
+    </div>
+
+    <!-- GOOGLE MAPS -->
+    <div class="map-wrap">
+      <h3 class="map-title">📍 Find Us Here</h3>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768.0!2d72.9412!3d19.1463!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b8f0b0b0b0b0%3A0x0!2sRamkrishna+Apartment%2C+Bhandup+West%2C+Mumbai%2C+Maharashtra+400078!5e0!3m2!1sen!2sin!4v1234567890"
+        width="100%" height="350" style="border:0; border-radius:16px;"
+        allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+  
+  <!-- REVIEW & RATING SECTION -->
+<section class="section review-section" id="reviews">
+  <h2 class="section-title">Customer Reviews</h2>
+  <p class="section-sub">What our customers are saying 💬</p>
+
+  <!-- Average Rating Display -->
+  <div class="rating-summary" id="ratingSummary">
+    <div class="avg-score" id="avgScore">–</div>
+    <div class="avg-stars" id="avgStars"></div>
+    <div class="avg-label" id="avgLabel">No reviews yet</div>
+  </div>
+
+  <!-- Review Form -->
+  <div class="review-form-wrap">
+    <h3>Leave a Review</h3>
+    <div class="star-selector" id="starSelector">
+      <span class="star-pick" data-val="1">★</span>
+      <span class="star-pick" data-val="2">★</span>
+      <span class="star-pick" data-val="3">★</span>
+      <span class="star-pick" data-val="4">★</span>
+      <span class="star-pick" data-val="5">★</span>
+    </div>
+    <p class="star-hint" id="starHint">Click a star to rate</p>
+    <input type="text" id="reviewName" placeholder="Your Name" maxlength="40" />
+    <textarea id="reviewComment" placeholder="Write your review here..." rows="3" maxlength="300"></textarea>
+    <button class="btn-primary" onclick="submitReview()">Submit Review</button>
+    <p class="review-success" id="reviewSuccess">✅ Thank you for your review!</p>
+  </div>
+
+  <!-- Reviews List -->
+  <div class="reviews-list" id="reviewsList"></div>
+</section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>🍜 <strong>Namaskar</strong> — Chinese Fast Food, Bhandup West, Mumbai</p>
+    <p>Made with ❤️ | &copy; 2025 Namaskar Restaurant</p>
+  </footer>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>🛒 Your Order</h3>
+      <button class="cart-close" onclick="toggleCart()">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your cart is empty. Add items from the menu!</p>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">Total: <span id="cartTotal">₹0</span></div>
+      <input type="text" id="customerName" placeholder="Your Name" />
+      <input type="tel" id="customerPhone" placeholder="Your Phone Number" />
+      <button class="whatsapp-btn" onclick="orderOnWhatsApp()">📲 Order via WhatsApp</button>
+      <button class="clear-btn" onclick="clearCart()">🗑 Clear Cart</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <div id="cart-container">
+    <h2>🛒 Cart</h2>
+    <ul id="cart-items"></ul>
+    <h3>Total: ₹<span id="cart-total">0</span></h3>
+</div>
+</div>
+</body>
+</html>
